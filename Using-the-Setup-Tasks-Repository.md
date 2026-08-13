@@ -45,7 +45,7 @@ The repository also contains development, configuration, asset, and maintenance 
 
 Use the README links instead of searching through folders:
 
-**Start Here → GitHub → Codio → Local Computer**
+> **Start Here → GitHub → Codio → Local Computer**
 
 Each guide is designed to answer four questions:
 

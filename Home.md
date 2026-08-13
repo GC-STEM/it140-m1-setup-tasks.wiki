@@ -4,19 +4,22 @@ Welcome to the **IT 140 Module One: Setup Tasks** Wiki.
 
 The README files are the **current step-by-step procedures**. Use the Wiki when you want help understanding the tools, choosing an environment, learning more after setup, or troubleshooting a problem.
 
-> **Start with the repository README:**  
+> **Start with the repository README:**
 > https://github.com/GC-STEM/it140-m1-setup-tasks
 
 ## Setup Path
 
 The student-facing setup guides follow this sequence:
 
-1. **Start Here** — review the main Setup Tasks README.  
+1. **Start Here** — review the main Setup Tasks README.
    https://github.com/GC-STEM/it140-m1-setup-tasks
-2. **GitHub** — create or configure the GitHub account information used by IT 140.  
+
+2. **GitHub** — create or configure the GitHub account information used by IT 140.
    https://github.com/GC-STEM/it140-m1-setup-tasks/blob/main/github/README.md
-3. **Codio** — configure and verify the Codio Virtual Desktop, the course reference environment.  
+
+3. **Codio** — configure and verify the Codio Virtual Desktop, the course reference environment.
    https://github.com/GC-STEM/it140-m1-setup-tasks/blob/main/codio/README.md
+
 4. **Local Computer** — if you want to work directly on a supported Windows, macOS, or Linux computer, follow that platform's README.
 
 Course instructions beginning with Module Two assume that you have a GitHub account and access to a configured course IDE.
