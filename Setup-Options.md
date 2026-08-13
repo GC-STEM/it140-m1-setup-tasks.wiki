@@ -38,7 +38,7 @@ Choose the CVD when you want:
 - Another environment to use if a local computer has a problem
 - The environment instructors or technical support can most easily reproduce
 
-**Setup instructions:**  
+**Setup instructions:**
 https://github.com/GC-STEM/it140-m1-setup-tasks/blob/main/codio/README.md
 
 ## Local Windows, macOS, or Linux
@@ -70,7 +70,7 @@ The course uses automation scripts to make the development environment more cons
 
 You do **not** need to memorize the names. Follow the README for your environment in order. Each procedure tells you which script to run, what successful completion looks like, and what to do next.
 
-For more about the tools installed by the automation, see [[What Is the Course IDE?]]. For implementation details intended primarily for maintainers, see the main course repository's [automation documentation](https://github.com/GC-STEM/it140/blob/main/scripts/README.md).
+For more about the tools installed by the automation, see [[What Is the Course IDE]]. For implementation details intended primarily for maintainers, see the main course repository's [automation documentation](https://github.com/GC-STEM/it140/blob/main/scripts/README.md).
 
 ## If Local Setup Does Not Work
 
