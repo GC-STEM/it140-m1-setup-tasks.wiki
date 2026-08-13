@@ -7,7 +7,7 @@ You do not need to understand every tool before completing Module One setup. The
 ## Course IDE Components
 
 | Software Category | Software | Student Use in IT 140 |
-| --- | --- | --- |
+| ---- | ---- | ---- |
 | Version control | [Git](https://git-scm.com/) and [GitHub CLI](https://cli.github.com/) | Obtain and manage assignment/project repositories and their change history |
 | Programming language | [Python 3.12](https://www.python.org/downloads/) | Write, run, and debug Python programs |
 | Test runner | [pytest and pytest-cov](https://docs.pytest.org/en/stable/) | Run provided tests and review results |
