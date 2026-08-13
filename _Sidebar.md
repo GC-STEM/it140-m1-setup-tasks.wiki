@@ -2,6 +2,10 @@
 
 - [[Home]]
 - [[Setup Options]]
+- [[What Is the Course IDE?]]
+- [[GitHub in IT 140]]
+- [[Using the Setup Tasks Repository]]
+- [[Explore Your Course IDE]]
 - [[Setup Problems and Support]]
 
 ### Start Setup

@@ -1,91 +1,46 @@
 # IT 140 Setup Tasks Wiki
 
-Welcome to the **IT 140 Module One: Setup Tasks** wiki.
+Welcome to the **IT 140 Module One: Setup Tasks** Wiki.
 
-This repository helps you prepare the development environment you will use to complete IT 140 programming activities. If this is your first programming course, do not worry if some of the tools are new. The setup guides provide the commands and steps you need.
+The README files are the **current step-by-step procedures**. Use the Wiki when you want help understanding the tools, choosing an environment, learning more after setup, or troubleshooting a problem.
 
-> **Start with the repository README.** The wiki helps you choose a setup path and find support, but the README files contain the current step-by-step setup instructions.
+> **Start with the repository README:**  
+> https://github.com/GC-STEM/it140-m1-setup-tasks
 
-## Start Here
+## Setup Path
 
-Complete the setup tasks in this order:
+The student-facing setup guides follow this sequence:
 
-1. **Review the main Setup Tasks README**  
+1. **Start Here** — review the main Setup Tasks README.  
    https://github.com/GC-STEM/it140-m1-setup-tasks
-
-2. **Set up your GitHub account**  
+2. **GitHub** — create or configure the GitHub account information used by IT 140.  
    https://github.com/GC-STEM/it140-m1-setup-tasks/blob/main/github/README.md
-
-3. **Configure the Codio Virtual Desktop (CVD)**  
+3. **Codio** — configure and verify the Codio Virtual Desktop, the course reference environment.  
    https://github.com/GC-STEM/it140-m1-setup-tasks/blob/main/codio/README.md
+4. **Local Computer** — if you want to work directly on a supported Windows, macOS, or Linux computer, follow that platform's README.
 
-4. **Optional: Set up the course IDE on your own computer**
-   - Windows: https://github.com/GC-STEM/it140-m1-setup-tasks/blob/main/local/windows/README.md
-   - macOS: https://github.com/GC-STEM/it140-m1-setup-tasks/blob/main/local/macOS/README.md
-   - Linux: https://github.com/GC-STEM/it140-m1-setup-tasks/blob/main/local/linux/README.md
+Course instructions beginning with Module Two assume that you have a GitHub account and access to a configured course IDE.
 
-If you are unsure which environment to use, see [[Setup Options]].
+## Use the Wiki for Reference
 
-If something goes wrong, see [[Setup Problems and Support]].
+- [[Setup Options]] — Compare the CVD and local environments and choose where you want to work.
+- [[What Is the Course IDE?]] — Learn what software and extensions make up the course development environment.
+- [[GitHub in IT 140]] — Learn the difference between Git and GitHub, how IT 140 uses repositories, and where to learn more.
+- [[Using the Setup Tasks Repository]] — Learn what a repository, README, and Markdown file are and how this repository is organized.
+- [[Explore Your Course IDE]] — Find beginner resources for VS Code, GitHub, and Markdown after setup.
+- [[Setup Problems and Support]] — Troubleshoot setup problems, collect useful diagnostic information, and find the right support channel.
 
-## What Is the Course IDE?
+## Two IT 140 Repositories
 
-An **integrated development environment (IDE)** is a collection of tools used to create software. The IT 140 course IDE includes the programming language, editor, version-control tools, testing tools, and extensions used in course activities.
+You will see two related repositories during setup:
 
-The course uses a consistent toolset so that assignment instructions, examples, automated tests, and technical support work as similarly as possible across supported environments.
+- **`GC-STEM/it140-m1-setup-tasks`** contains the student-facing Module One setup procedures and setup support information.
+- **`GC-STEM/it140`** contains the central course automation, course-wide repository information, and shared technical resources.
 
-The detailed list of course IDE software is maintained in the main Setup Tasks README:
+You do **not** need to manually clone the central `it140` repository during normal setup. The automation obtains the files it needs. Assignment and project instructions will tell you when to clone a student work repository.
 
-https://github.com/GC-STEM/it140-m1-setup-tasks#course-ide-manifest
-
-## Codio or Your Own Computer?
-
-The **Codio Virtual Desktop (CVD)** is the course reference environment. It runs in your browser and already contains the main system software needed for IT 140.
-
-A **local course IDE** runs directly on your Windows, macOS, or Linux computer. Local setup is useful if you prefer working on your own computer, but it requires installing and configuring software on that computer.
-
-You may use both environments. Keeping the CVD available also gives you another place to work if your local setup has a problem.
-
-See [[Setup Options]] for help choosing.
-
-## Two IT 140 Repositories You Will See
-
-### Module One Setup Tasks
-
-**Repository:** `GC-STEM/it140-m1-setup-tasks`
-
-https://github.com/GC-STEM/it140-m1-setup-tasks
-
-Use this repository for:
-
-- Module One setup instructions
-- GitHub account setup guidance
-- CVD setup instructions
-- Local Windows, macOS, and Linux setup instructions
-- Setup-specific troubleshooting and issue reporting
-
-### Main Course Repository
-
-**Repository:** `GC-STEM/it140`
-
-https://github.com/GC-STEM/it140
-
-The main course repository is the central location for course automation, course-wide repository information, and shared technical resources.
-
-You **do not need to manually clone the main `it140` repository** as part of normal course setup. The course automation obtains the files it needs.
-
-For exact setup commands, always return to the **Module One Setup Tasks** repository.
-
-## Wiki Pages
-
-- [[Home]] — Start here and learn how the setup repository fits into IT 140.
-- [[Setup Options]] — Decide whether to use the CVD, a local course IDE, or both.
-- [[Setup Problems and Support]] — Find the right place to ask for help and learn what information to include.
+See [[Using the Setup Tasks Repository]] for more detail.
 
 ## After Setup
 
 After your course IDE is configured and verified, return to your IT 140 course in Brightspace and continue with the remaining Module One activities.
-
-Later course repositories will contain the starter files and instructions for assignments and projects. The main IT 140 repository provides course-wide links and status information:
-
-https://github.com/GC-STEM/it140
