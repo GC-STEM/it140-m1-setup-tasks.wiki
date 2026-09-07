@@ -17,8 +17,8 @@ The automation scripts end with a summary designed to tell you whether the phase
 
 - A normal successful configuration or update typically reports `PASS` and exit code `0`.
 - A successful verification reports `COMPLIANT`, `Failed: 0`, and exit code `0`.
-- If you see `FAIL`, `PARTIAL`, `NOT COMPLIANT`, a nonzero exit code, or a remediation message, do not guess at a repair or blindly continue.
-- If the summary says a restart is needed, save your work and follow the restart instructions in the README.
+* If you see `FAIL`, `PARTIAL`, `NOT COMPLIANT`, a nonzero exit code, or a remediation message, do not guess at a repair or blindly continue.
+* If the summary says a restart is needed, save your work and follow the restart instructions in the README.
 - Follow the **Next step** shown by the script when one is provided.
 
 ## What Information Should I Collect?
