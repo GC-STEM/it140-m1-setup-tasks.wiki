@@ -18,11 +18,11 @@ A useful beginner model is:
 
 IT 140 uses GitHub to provide:
 
-- Public course repositories with assignment/project starter files and documentation
-- Private personal repositories where students can store their own work
-- GitHub Actions checks that provide formative technical feedback
-- Issues for technical repository problems
-- Discussions for repository-related questions
+* Public course repositories with assignment/project starter files and documentation
+* Private personal repositories where students can store their own work
+* GitHub Actions checks that provide formative technical feedback
+* Issues for technical repository problems
+* Discussions for repository-related questions
 
 GitHub does **not** replace D2L Brightspace. Brightspace remains the system for assignment submission, grading, deadlines, and instructor feedback.
 
@@ -70,9 +70,9 @@ For Modules Two, Three, and Four, you create one personal repository for that as
 
 When you return later:
 
-- Open the existing local clone if it is on your current device.
-- If the personal GitHub repository exists but the local clone does not, clone the **existing personal repository**.
-- Do not create another repository from the public course template simply because you changed computers.
+* Open the existing local clone if it is on your current device.
+* If the personal GitHub repository exists but the local clone does not, clone the **existing personal repository**.
+* Do not create another repository from the public course template simply because you changed computers.
 
 The Projects repository is different in one important way: you create one personal `it140-projects` repository in Module Five and continue using that same repository in Modules Six and Seven.
 
@@ -141,9 +141,9 @@ Questions about grading, rubric interpretation, deadlines, or your individual su
 
 GitHub provides free documentation and beginner learning resources:
 
-- GitHub Docs: https://docs.github.com/
-- GitHub Skills: https://skills.github.com/
-- GitHub CLI manual: https://cli.github.com/manual/
+* GitHub Docs: https://docs.github.com/
+* GitHub Skills: https://skills.github.com/
+* GitHub CLI manual: https://cli.github.com/manual/
 
 You do not need to complete outside GitHub training before beginning IT 140. Use these resources when you want additional background or practice.
 

@@ -16,28 +16,28 @@ https://github.com/GC-STEM/it140-m1-setup-tasks/blob/main/codio/README.md
 
 The automation scripts end with a summary designed to tell you whether the phase succeeded and what to do next.
 
-- A normal successful configuration or update typically reports `PASS` and exit code `0`.
-- A successful verification reports `COMPLIANT`, `Failed: 0`, and exit code `0`.
-- If you see `FAIL`, `PARTIAL`, `NOT COMPLIANT`, a nonzero exit code, or a remediation message, do not guess at a repair or blindly continue.
-- If the summary says a restart is needed, save your work and follow the restart instructions in the README.
-- Follow the **Next step** shown by the script when one is provided.
+* A normal successful configuration or update typically reports `PASS` and exit code `0`.
+* A successful verification reports `COMPLIANT`, `Failed: 0`, and exit code `0`.
+* If you see `FAIL`, `PARTIAL`, `NOT COMPLIANT`, a nonzero exit code, or a remediation message, do not guess at a repair or blindly continue.
+* If the summary says a restart is needed, save your work and follow the restart instructions in the README.
+* Follow the **Next step** shown by the script when one is provided.
 
 ## What Information Should I Collect?
 
 Before asking for help, collect as much of the following as you can:
 
-- Environment: CVD, Windows, macOS, or Linux
-- Operating-system version, if using your own computer
-- README section or numbered step where the problem occurred
-- What you were trying to do
-- What you expected to happen
-- What actually happened
-- Exact command you entered, if applicable
-- Complete error message or final script summary
-- Script or application name
-- Troubleshooting steps you already tried
-- Screenshot, if the problem is visible in a graphical interface
-- Relevant setup log or transcript, if one was created
+* Environment: CVD, Windows, macOS, or Linux
+* Operating-system version, if using your own computer
+* README section or numbered step where the problem occurred
+* What you were trying to do
+* What you expected to happen
+* What actually happened
+* Exact command you entered, if applicable
+* Complete error message or final script summary
+* Script or application name
+* Troubleshooting steps you already tried
+* Screenshot, if the problem is visible in a graphical interface
+* Relevant setup log or transcript, if one was created
 
 The scripts store logs in the `it140/logs` folder under your user home directory. On the CVD, macOS, and Linux this is:
 
@@ -81,14 +81,14 @@ Before posting a screenshot, error message, log, or terminal output, check it fo
 
 Do not post:
 
-- Passwords
-- Authentication or verification codes
-- GitHub personal access tokens
-- Recovery codes
-- Student identification numbers
-- Private contact information
-- Other credentials or secrets
-- Complete solutions to graded assignments
+* Passwords
+* Authentication or verification codes
+* GitHub personal access tokens
+* Recovery codes
+* Student identification numbers
+* Private contact information
+* Other credentials or secrets
+* Complete solutions to graded assignments
 
 If you are unsure whether something is safe to share, ask your instructor before posting it publicly.
 
@@ -131,10 +131,10 @@ Once you begin an assignment or project, use that activity repository for techni
 
 Examples:
 
-- Module Two: https://github.com/GC-STEM/it140-m2-assignment/issues
-- Module Three: https://github.com/GC-STEM/it140-m3-assignment/issues
-- Module Four: https://github.com/GC-STEM/it140-m4-assignment/issues
-- Projects: https://github.com/GC-STEM/it140-projects/issues
+* Module Two: https://github.com/GC-STEM/it140-m2-assignment/issues
+* Module Three: https://github.com/GC-STEM/it140-m3-assignment/issues
+* Module Four: https://github.com/GC-STEM/it140-m4-assignment/issues
+* Projects: https://github.com/GC-STEM/it140-projects/issues
 
 A problem with an assignment repository is different from a **course IDE setup/configuration problem**. If Python, Git, GitHub CLI, VS Code, or another required course tool is missing or broken across repositories, return to Module One setup support.
 
@@ -169,7 +169,7 @@ Include the course, environment, setup step, exact error, and any safe screensho
 
 ## Return to Setup
 
-- Main Setup Tasks README: https://github.com/GC-STEM/it140-m1-setup-tasks
-- GitHub account setup: https://github.com/GC-STEM/it140-m1-setup-tasks/blob/main/github/README.md
-- CVD setup: https://github.com/GC-STEM/it140-m1-setup-tasks/blob/main/codio/README.md
-- [[Setup Options]]
+* Main Setup Tasks README: https://github.com/GC-STEM/it140-m1-setup-tasks
+* GitHub account setup: https://github.com/GC-STEM/it140-m1-setup-tasks/blob/main/github/README.md
+* CVD setup: https://github.com/GC-STEM/it140-m1-setup-tasks/blob/main/codio/README.md
+* [[Setup Options]]

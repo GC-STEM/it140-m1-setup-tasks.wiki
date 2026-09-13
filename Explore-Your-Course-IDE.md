@@ -8,8 +8,8 @@ None of these resources replaces the current assignment instructions in Brightsp
 
 If VS Code is new to you, start with Microsoft's short beginner material:
 
-- [Getting Started with VS Code](https://learn.microsoft.com/en-us/shows/visual-studio-code/learn-visual-studio-code-in-7min-official-beginner-tutorial)
-- In VS Code, open **Help > Get Started** to revisit the built-in walkthroughs.
+* [Getting Started with VS Code](https://learn.microsoft.com/en-us/shows/visual-studio-code/learn-visual-studio-code-in-7min-official-beginner-tutorial)
+* In VS Code, open **Help > Get Started** to revisit the built-in walkthroughs.
 
 Focus first on skills you will use immediately: opening a folder, opening and saving files, using the Explorer, opening a Terminal, running Python, and reading error messages.
 
@@ -17,8 +17,8 @@ Focus first on skills you will use immediately: opening a folder, opening and sa
 
 GitHub Skills provides small guided exercises:
 
-- [Introduction to GitHub](https://github.com/skills/introduction-to-github)
-- [Communicate using Markdown](https://github.com/skills/communicate-using-markdown)
+* [Introduction to GitHub](https://github.com/skills/introduction-to-github)
+* [Communicate using Markdown](https://github.com/skills/communicate-using-markdown)
 
 For how IT 140 uses GitHub, see [[GitHub in IT 140]].
 
@@ -26,8 +26,8 @@ For how IT 140 uses GitHub, see [[GitHub in IT 140]].
 
 Markdown files end in `.md` and are commonly used for README files and software documentation. You do not need to memorize Markdown syntax before Module Two; learn the formatting you need as you encounter it.
 
-- [Markdown Guide — Getting Started](https://www.markdownguide.org/getting-started/)
-- [GitHub Skills — Communicate using Markdown](https://github.com/skills/communicate-using-markdown)
+* [Markdown Guide — Getting Started](https://www.markdownguide.org/getting-started/)
+* [GitHub Skills — Communicate using Markdown](https://github.com/skills/communicate-using-markdown)
 
 ## CVD Resource Bookmarks
 

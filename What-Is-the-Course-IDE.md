@@ -49,7 +49,7 @@ A **local course IDE** installs and configures the course tools directly on a su
 
 This Wiki page is an explanatory overview, not the controlled software manifest. The exact automation requirements, package identifiers, versions or version rules, supported deployment profiles, and managed software inventory are maintained in the main course repository:
 
-- Main course repository: https://github.com/GC-STEM/it140
-- Controlled manifest: https://github.com/GC-STEM/it140/blob/main/scripts/.manifest/it140_manifest.json
+* Main course repository: https://github.com/GC-STEM/it140
+* Controlled manifest: https://github.com/GC-STEM/it140/blob/main/scripts/.manifest/it140_manifest.json
 
 That separation keeps the Wiki readable while allowing the automation manifest to remain the authoritative technical source.

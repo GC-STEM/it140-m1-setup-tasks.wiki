@@ -23,19 +23,19 @@ Course instructions beginning with Module Two assume that you have a GitHub acco
 
 ## Use the Wiki for Reference
 
-- [[Setup Options]] — Compare the CVD and local environments and choose where you want to work.
-- [[What Is the Course IDE]] — Learn what software and extensions make up the course development environment.
-- [[GitHub in IT 140]] — Learn the difference between Git and GitHub, how IT 140 uses public course repositories and personal repositories, and where to learn more.
-- [[Using the Setup Tasks Repository]] — Learn what a repository, README, and Markdown file are and how this repository is organized.
-- [[Explore Your Course IDE]] — Find beginner resources for VS Code, GitHub, and Markdown after setup.
-- [[Setup Problems and Support]] — Troubleshoot setup problems, collect useful diagnostic information, and find the right support channel.
+* [[Setup Options]] — Compare the CVD and local environments and choose where you want to work.
+* [[What Is the Course IDE]] — Learn what software and extensions make up the course development environment.
+* [[GitHub in IT 140]] — Learn the difference between Git and GitHub, how IT 140 uses public course repositories and personal repositories, and where to learn more.
+* [[Using the Setup Tasks Repository]] — Learn what a repository, README, and Markdown file are and how this repository is organized.
+* [[Explore Your Course IDE]] — Find beginner resources for VS Code, GitHub, and Markdown after setup.
+* [[Setup Problems and Support]] — Troubleshoot setup problems, collect useful diagnostic information, and find the right support channel.
 
 ## Two IT 140 Repositories
 
 You will see two related repositories during setup:
 
-- **`GC-STEM/it140-m1-setup-tasks`** contains the student-facing Module One setup procedures and setup support information.
-- **`GC-STEM/it140`** contains the central course automation, course-wide repository information, and shared technical resources.
+* **`GC-STEM/it140-m1-setup-tasks`** contains the student-facing Module One setup procedures and setup support information.
+* **`GC-STEM/it140`** contains the central course automation, course-wide repository information, and shared technical resources.
 
 You do **not** need to manually clone the central `it140` repository during normal setup. The automation obtains the files it needs.
 

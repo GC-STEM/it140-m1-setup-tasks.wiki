@@ -33,10 +33,10 @@ The CVD is a cloud-based Linux desktop that opens through your web browser. It d
 
 Choose the CVD when you want:
 
-- The environment that most closely matches course screenshots and demonstrations
-- A course environment without installing the full IDE on your own computer
-- Another environment to use if a local computer has a problem
-- The environment instructors or technical support can most easily reproduce
+* The environment that most closely matches course screenshots and demonstrations
+* A course environment without installing the full IDE on your own computer
+* Another environment to use if a local computer has a problem
+* The environment instructors or technical support can most easily reproduce
 
 **Setup instructions:**
 https://github.com/GC-STEM/it140-m1-setup-tasks/blob/main/codio/README.md
@@ -47,26 +47,26 @@ A local course IDE runs directly on your own computer. Local installation can be
 
 Before starting a local setup:
 
-- Use the compatibility check in that operating system's README.
-- Confirm that you are allowed to install software and make the documented changes.
-- Do not bypass controls on an employer-, school-, or family-managed computer.
-- Remember that most students need at most one local installation.
+* Use the compatibility check in that operating system's README.
+* Confirm that you are allowed to install software and make the documented changes.
+* Do not bypass controls on an employer-, school-, or family-managed computer.
+* Remember that most students need at most one local installation.
 
 **Setup instructions:**
 
-- Windows: https://github.com/GC-STEM/it140-m1-setup-tasks/blob/main/local/windows/README.md
-- macOS: https://github.com/GC-STEM/it140-m1-setup-tasks/blob/main/local/macOS/README.md
-- Linux: https://github.com/GC-STEM/it140-m1-setup-tasks/blob/main/local/linux/README.md
+* Windows: https://github.com/GC-STEM/it140-m1-setup-tasks/blob/main/local/windows/README.md
+* macOS: https://github.com/GC-STEM/it140-m1-setup-tasks/blob/main/local/macOS/README.md
+* Linux: https://github.com/GC-STEM/it140-m1-setup-tasks/blob/main/local/linux/README.md
 
 ## What Do the Setup Scripts Do?
 
 The course uses automation scripts to make the development environment more consistent across supported platforms. You may see lifecycle names such as:
 
-- `prepare_it140`
-- `install_it140`
-- `configure_it140`
-- `verify_it140`
-- `update_it140`
+* `prepare_it140`
+* `install_it140`
+* `configure_it140`
+* `verify_it140`
+* `update_it140`
 
 You do **not** need to memorize the names. Follow the README for your environment in order. Each procedure tells you which script to run, what successful completion looks like, and what to do next.
 
