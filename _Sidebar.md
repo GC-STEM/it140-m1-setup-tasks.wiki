@@ -1,3 +1,5 @@
+<!-- markdownlint-disable-file MD041 -->
+
 ## IT 140 Setup Tasks
 
 * [[Home]]
